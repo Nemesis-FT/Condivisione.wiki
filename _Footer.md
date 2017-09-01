@@ -1,0 +1,1 @@
+Condivisione è stato scritto da Balugani Lorenzo, con il contributo di Stefano Pigozzi.
